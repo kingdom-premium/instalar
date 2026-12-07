@@ -2,7 +2,9 @@
 # Faz: GitHub CLI (se faltar, pelo winget), login no GitHub pelo navegador,
 # baixa o instalador da versão publicada, confere a soma SHA-256 e roda.
 # Cole no PowerShell:  irm https://kingdom-premium.github.io/instalar/win.txt | iex
-$ErrorActionPreference = 'Stop'
+# 'Continue' de propósito: no Windows PowerShell 5.1, com 'Stop', qualquer texto que o gh escreve no stderr
+# (ex.: "You are not logged into any GitHub hosts") vira erro fatal. Cada passo confere $LASTEXITCODE e para com throw.
+$ErrorActionPreference = 'Continue'
 $Repo = 'kingdom-premium/premium-core'
 
 function Atualiza-Caminho {
@@ -38,7 +40,7 @@ gh auth setup-git
 
 Write-Host ''
 Write-Host '== Procurando a versão mais nova do Kingdom Premium'
-$tag = gh release view --repo $Repo --json tagName --jq .tagName
+$tag = gh release view --repo $Repo --json tagName --jq .tagName 2>$null
 if ($LASTEXITCODE -ne 0) {
     throw 'Sua conta do GitHub ainda não tem acesso ao Kingdom Premium. Veja o e-mail de convite (botão Join) e rode a linha de novo.'
 }
