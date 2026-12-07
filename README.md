@@ -2,11 +2,11 @@
 
 Mac (Terminal):
 
-    curl -fsSL https://raw.githubusercontent.com/kingdom-premium/instalar/main/mac.sh | bash
+    curl -fsSL https://kingdom-premium.github.io/instalar/mac.sh | bash
 
 Windows (PowerShell):
 
-    irm https://raw.githubusercontent.com/kingdom-premium/instalar/main/win.ps1 | iex
+    irm https://kingdom-premium.github.io/instalar/win.txt | iex
 
 Estes scripts não têm segredo. Eles:
 1. instalam o GitHub CLI;

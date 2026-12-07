@@ -1,7 +1,7 @@
 # Início do Kingdom Premium no Windows. Público e sem segredo.
 # Faz: GitHub CLI (se faltar, pelo winget), login no GitHub pelo navegador,
 # baixa o instalador da versão publicada, confere a soma SHA-256 e roda.
-# Cole no PowerShell:  irm https://raw.githubusercontent.com/kingdom-premium/instalar/main/win.ps1 | iex
+# Cole no PowerShell:  irm https://kingdom-premium.github.io/instalar/win.txt | iex
 $ErrorActionPreference = 'Stop'
 $Repo = 'kingdom-premium/premium-core'
 

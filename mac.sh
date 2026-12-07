@@ -1,5 +1,6 @@
 #!/bin/bash
 # Início do Kingdom Premium no Mac. Público e sem segredo.
+# Cole no Terminal:  curl -fsSL https://kingdom-premium.github.io/instalar/mac.sh | bash
 # Faz: Homebrew e GitHub CLI (se faltarem), login no GitHub pelo navegador,
 # baixa o instalador da versão publicada, confere a soma SHA-256 e roda.
 # Perguntas vão para o Terminal (/dev/tty), porque este script chega por um pipe.
